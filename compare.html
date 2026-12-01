@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare storage · World Storage Atlas</title>
+<meta name="description" content="Compare every type of storage, from SSDs and hard drives to memory cards, cloud storage, M-DISC, LTO tape and DNA: capacity, speed, lifespan and cost, with a storage calculator.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+</head>
+<body data-page="compare">
+<main class="tool">
+  <section class="hero" style="text-align:center">
+    <p class="kicker">Interactive · Compare storage</p>
+    <h1>Every kind of storage, <span class="grad">side by side</span></h1>
+    <p class="lead" style="margin:0 auto">From books to DNA: how much can each kind of storage hold, how fast is it, how long does it last and what does it cost? Click a column to sort.</p>
+  </section>
+  <div class="tpanel" style="overflow-x:auto">
+    <h2>Complete storage comparison</h2>
+    <table class="htable" id="cmp"><thead><tr><th></th><th data-s="0">Storage type</th><th data-s="1">Typical capacity</th><th data-s="2">Speed</th><th data-s="3">Lifespan</th><th data-s="4">Cost</th><th>Best use</th></tr></thead><tbody></tbody></table>
+    <p class="muted" style="font-size:13px">Typical ranges for products sold in 2026, not measurements of any single product. Lifespans depend heavily on use, heat and storage conditions.</p>
+  </div>
+  <div class="tpanel">
+    <h2>Storage calculator</h2>
+    <p>Enter a size to see what it could hold.</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><input type="number" id="amt" value="1000" min="0" step="any" style="width:140px;padding:9px 12px;border-radius:10px;border:1px solid var(--border);background:var(--surface2);color:var(--text);font:600 15px var(--sans)">
+      <select id="unit" style="padding:9px 12px;border-radius:10px;border:1px solid var(--border);background:var(--surface2);color:var(--text);font:600 15px var(--sans)"><option value="0.001">MB</option><option value="1" selected>GB</option><option value="1000">TB</option><option value="1000000">PB</option></select></div>
+    <div class="glist" id="calc" style="grid-template-columns:repeat(auto-fill,minmax(170px,1fr))"></div>
+    <p class="muted" style="font-size:13px">Rough averages: a phone photo is about 4 MB, an ebook about 5 MB, a song about 4 MB, an HD movie about 5 GB, a 4K movie about 20 GB and a modern game about 80 GB.</p>
+  </div>
+  <div class="tpanel"><h2>How much storage does popular media need?</h2>
+    <div class="glist">
+      <article class="gcard"><h3>📖 An average book</h3><p>1 to 5 MB, depending on images and formatting.</p></article>
+      <article class="gcard"><h3>📚 An encyclopedia set</h3><p>5 to 50 GB, depending on images and edition.</p></article>
+      <article class="gcard"><h3>💿 A DVD movie</h3><p>4.7 to 8.5 GB.</p></article>
+      <article class="gcard"><h3>📀 A Blu-ray movie</h3><p>25 to 100 GB.</p></article>
+      <article class="gcard"><h3>📺 The Simpsons, every season</h3><p>1 to 5 TB: about 1 TB as compressed streaming files, about 3 TB in HD, 5 TB or more as a high-quality archive.</p></article>
+      <article class="gcard"><h3>🎬 One Piece anime (1,000+ episodes)</h3><p>500 GB compressed, 2 to 5 TB or more as an HD archive.</p></article>
+      <article class="gcard"><h3>📖 One Piece manga (100+ volumes)</h3><p>2 to 10 GB, depending on scan quality.</p></article>
+      <article class="gcard"><h3>⚡ The seven Harry Potter books</h3><p>Under 10 MB as text, usually under 100 MB with covers and formatting.</p></article>
+      <article class="gcard"><h3>🌐 English Wikipedia</h3><p>About 25 GB of compressed text for every current article, and many terabytes with every past version and picture.</p></article>
+    </div></div>
+  <div class="tpanel" style="overflow-x:auto"><h2>Long-term storage ranking</h2>
+    <table class="htable"><thead><tr><th>Technology</th><th>Expected lifespan</th><th>Main advantage</th></tr></thead><tbody>
+      <tr><td>🧬 DNA storage</td><td>Thousands of years possible</td><td>Extreme data density</td></tr>
+      <tr><td>🔷 Glass storage</td><td>Thousands of years possible</td><td>Very stable material</td></tr>
+      <tr><td>💿 M-DISC</td><td>100+ years claimed</td><td>Resistant optical archive</td></tr>
+      <tr><td>📼 Magnetic tape (LTO)</td><td>20 to 30 years</td><td>Cheap, massive archives</td></tr>
+      <tr><td>💽 Hard drive</td><td>3 to 7 years</td><td>Low cost per terabyte</td></tr>
+      <tr><td>⚡ SSD</td><td>5 to 10 years</td><td>Fast everyday storage</td></tr>
+    </tbody></table>
+    <p>No storage lasts forever. Keep important files in at least three copies, on two different kinds of storage, with one copy somewhere else: the 3-2-1 rule. See the <a href="guides.html">storage guides</a>.</p></div>
+</main>
+<script src="data-index.js"></script>
+<script src="storageart.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script>
+(function () {
+  "use strict";
+  const $ = s => document.querySelector(s), esc = MA.esc;
+  // [name, drawing, capacity text, capacity GB (for sorting), speed text, MB/s, lifespan text, years, cost text, cost rank, best use]
+  const R = [
+    ["NVMe SSD", "m2", "500 GB – 8 TB", 8000, "3,000–14,000 MB/s", 14000, "5–10 years", 10, "High", 4, "Gaming, computers, professional work"],
+    ["SATA SSD", "ssd", "250 GB – 8 TB", 8000, "450–600 MB/s", 600, "5–10 years", 10, "Medium", 3, "Everyday computers"],
+    ["Hard disk drive (HDD)", "hdd", "500 GB – 24 TB", 24000, "80–250 MB/s", 250, "3–7 years", 7, "Low", 2, "Backups and large files"],
+    ["USB flash drive", "usb", "8 GB – 2 TB", 2000, "20–400 MB/s", 400, "3–10 years", 10, "Medium", 3, "Portable files"],
+    ["SD / microSD card", "card", "16 GB – 2 TB", 2000, "10–300 MB/s", 300, "3–10 years", 10, "Medium", 3, "Cameras, phones, drones"],
+    ["Cloud storage", "cloud", "GB to petabytes", 1e6, "Internet speed", 100, "Depends on provider", 15, "Subscription", 3, "Remote access and backups"],
+    ["M-DISC", "disc", "25–100 GB per disc", 100, "Optical drive speed", 36, "100–1,000 years claimed", 1000, "Medium", 3, "Long-term archives"],
+    ["LTO magnetic tape", "tape", "Up to 30 TB+ per cartridge", 30000, "100–400 MB/s", 400, "20–30 years", 30, "Very low per TB", 1, "Professional archives"],
+    ["DNA storage", "chip", "Petabytes per gram", 1e9, "Very slow", 0.001, "Thousands of years possible", 5000, "Extremely expensive", 6, "Future archival storage"],
+    ["Glass storage", "disc", "Petabytes possible", 1e7, "Experimental", 0.01, "Thousands of years possible", 5000, "Experimental", 5, "Future archives"]
+  ];
+  let sk = -1, dir = 1;
+  const KEY = [r => r[0], r => r[3], r => r[5], r => r[7], r => r[9]];
+  function draw() {
+    const L = sk < 0 ? R : [...R].sort((a, b) => { const x = KEY[sk](a), y = KEY[sk](b); return (x > y ? 1 : x < y ? -1 : 0) * dir; });
+    $("#cmp tbody").innerHTML = L.map(r => `<tr><td style="width:64px">${StorageArt.svg(StorageArt.D[r[1]](200))}</td><td><b>${esc(r[0])}</b></td><td>${r[2]}</td><td>${r[4]}</td><td>${r[6]}</td><td>${r[8]}</td><td>${esc(r[10])}</td></tr>`).join("");
+  }
+  $("#cmp thead").onclick = e => { const th = e.target.closest("th[data-s]"); if (!th) return; const k = +th.dataset.s; dir = sk === k ? -dir : (k === 0 ? 1 : -1); sk = k; draw(); };
+  draw();
+  const ITEMS = [["📷", "phone photos", 0.004], ["🎵", "songs", 0.004], ["📖", "ebooks", 0.005], ["🎬", "HD movies", 5], ["🎞️", "4K movies", 20], ["🎮", "modern games", 80], ["⏱️", "hours of HD video", 3]];
+  function calc() {
+    const gb = (+$("#amt").value || 0) * +$("#unit").value;
+    $("#calc").innerHTML = gb > 0 ? ITEMS.map(([i, n, s]) => `<article class="gcard"><h3>${i} ${Math.floor(gb / s).toLocaleString("en")}</h3><p>${n}</p></article>`).join("") : "<p class='muted'>Enter a size above zero.</p>";
+  }
+  $("#amt").oninput = calc; $("#unit").onchange = calc; calc();
+})();
+</script>
+<script src="chat.js" data-site="World Storage Atlas" data-repo="enzo-bet/storage-site" data-repo-id="" data-category="General" data-category-id="" defer></script>
+<script src="atlas-links.js" data-site="storage" defer></script>
+</body>
+</html>
