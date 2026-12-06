@@ -1,0 +1,214 @@
+GNOME () is a desktop environment and suite of software for Linux and BSD developed by the GNOME Project and released as free and open source software. The primary components of GNOME are the GNOME Shell, which provides features such as virtual desktops and window management; and the GNOME Core Applications, which distribute a suite of software that integrates with the shell and provides basic system features such as a file manager and a computer configuration application.
+The GNOME Project is composed of both volunteers and paid contributors, the largest contributor being Red Hat. In 2023 and 2024, GNOME received €1,000,000 from Germany's Sovereign Tech Fund.
+
+
+== Interface design ==
+Since GNOME 2, productivity has been a key focus for GNOME. To meet this end, the GNOME Human Interface Guidelines (HIG) were created. All GNOME programs share a coherent style of interfaces but are not limited to the employment of the same GUI widgets. Rather, the design of the GNOME's interface is guided by concepts described in the HIG, itself relying on insights from cognitive ergonomics. The HIG addresses everything from interface design to the recommended pixel-based layout of widgets.
+During the GNOME 2 rewrite, many settings deemed of little value to the majority of users were removed. The guiding principle was outlined by Havoc Pennington – a software developer involved in the project – who emphasized that it is better to make software behave correctly by default than to add a UI preference to get the desired behavior:
+
+A traditional free software application is configurable so that it has the union of all features anyone's ever seen in any equivalent application on any other historical platform. Or even configurable to be the union of all applications that anyone's ever seen on any historical platform (Emacs *cough*).
+Does this hurt anything? Yes it does. It turns out that preferences have a cost. [...] [E]ach one has a price, and you have to carefully consider its value. Many users and developers don't understand this, and end up with a lot of cost and little value for their preferences dollar.
+
+
+== Features ==
+
+
+=== Accessibility ===
+
+GNOME is credited for helping people with disabilities use computers. The GNOME Human Interface Guidelines try to take this into account, but specific issues are solved by special software.
+GNOME addresses computer accessibility issues by using the Accessibility Toolkit (ATK) API, which allows enhancing user experience by using special input methods and speech synthesis and speech recognition software. Particular utilities are registered with ATK using Assistive Technology Service Provider Interface (AT-SPI), and become globally used throughout the desktop. Several assistive technology providers, including Orca screen reader and Dasher input method, were developed specifically for use with GNOME.
+
+
+=== Internationalization and localization ===
+
+The internationalization and localization of GNOME software relies on locale, and supports 197 languages with varying levels of completion, with some not being translated at all. 
+
+
+== Session types ==
+
+
+=== GNOME Shell ===
+
+GNOME Shell is the main graphical shell of GNOME. It features a top bar holding (from left to right) an Overview button, a clock and an integrated system status menu. The application menu displays the name of the application in focus and provides access to functions such as accessing the application's preferences, closing the application, or creating a new application window. The status menu holds various system status indicators, shortcuts to system settings, and session actions including logging out, switching users, locking the screen, and suspending the computer.
+Clicking on the Activities button, moving the mouse to the top-left hot corner or pressing the Super key brings up the Overview. The Overview gives users an overview of current activities and provides a way to switch between windows and workspaces and to launch applications. The Dash on the bottom houses shortcuts to favorite applications, currently open windows, and an application picker button to show a list of all installed applications. A search bar appears at the top and a workspace list for viewing and switching between workspaces is directly above it. Notifications appear from the top of the shell.
+
+
+=== GNOME Classic ===
+From GNOME 3.8 onward a suite of officially supported GNOME Shell extensions are provided. These add an applications menu and a "Places" menu on the top bar, a panel with a windows list across the bottom, a "Show Desktop" button in the bottom left, and a virtual desktops button in the bottom right. GNOME Classic also adds the minimize and maximize buttons to window headers.
+
+
+=== GNOME Flashback ===
+
+GNOME Flashback is an official session for GNOME 3. Based on GNOME Panel and Metacity, it has lower hardware requirements and uses fewer system resources than GNOME Shell. It provides a traditional and customizable taskbar with many plugins bundled in one package (gnome-applets), including a customizable start menu. It provides a similar user experience to the GNOME 2.x series.
+GNOME Flashback consists of the following components:
+
+Metacity – a window manager.
+GNOME Panel – a taskbar.
+gnome-applets –a collection of applets for the GNOME Panel.
+
+
+=== GNOME Mobile ===
+
+GNOME Mobile is a set of patches on top of the GNOME stack, that make GNOME suitable for mobile phones and touch devices. The ability for GTK 4 based applications to adapt to differing screen sizes is provided by Libadwaita, a component library built using GTK 4. GNOME Mobile is available as a desktop environment in PostmarketOS.
+
+
+== Applications ==
+
+
+=== Core Applications ===
+
+Since the release of GNOME 3.0, GNOME has distributed a set of applications known as the GNOME Core Applications with every release. These applications are included in every 6-month release cycle and consist of applications such as Settings and Files.
+
+
+=== Development tools ===
+
+The GNOME project provides a suite of software development tools to facilitate the creation of GNOME software. These tools are designed to help with development of applications and libraries used within the GNOME ecosystem.
+
+Integrated Development Environments (IDEs):
+GNOME Builder: The official IDE developed by the GNOME project, replacing the older Anjuta IDE.
+User interface design:
+Cambalache Interface Designer: A Rapid Application Development (RAD) IDE for GTK 3 and GTK 4, serving as the successor to the Glade Interface Designer.
+Debugging and Documentation Tools:
+GTK Inspector: Shipped with GTK, this tool allows developers to inspect the widget tree of an application for debugging purposes.
+Devhelp: A GNOME utility for browsing and searching API documentation.
+Libraries and Frameworks:
+libsoup: A library that enables GNOME applications to access HTTP servers using GObject.
+BuildStream: A flexible, extensible framework written in Python for modelling build and CI pipelines using a declarative YAML format.
+
+
+=== GNOME Circle ===
+
+GNOME Circle is a collection of third party apps and libraries that are built upon GNOME technologies and have applied to the GNOME Circle programme. The GNOME project provides benefits such as GNOME Foundation membership and advertising to applications admitted to the programme.
+
+
+== History ==
+
+
+=== GNOME 1 ===
+
+GNOME was started on 15 August 1997 by Miguel de Icaza and Federico Mena as a free software project to develop a desktop environment and applications. It was founded in part because the K Desktop Environment, which was growing in popularity, relied on the Qt widget toolkit which used a proprietary software license until version 2.0 (June 1999). In place of Qt, GTK (formerly called GIMP Toolkit) was chosen as the base of GNOME. GTK is licensed under the GNU Lesser General Public License (LGPL), a free software license that allows software linking to it to use a much wider set of licenses, including proprietary software licenses. GNOME itself is licensed under the LGPL for its libraries and the GNU General Public License (GPL) for its applications.
+GNOME was formerly a part of the GNU Project, but that is no longer the case. In 2021, GNOME Executive Director Neil McGovern publicly tweeted that GNOME was not a GNU project and that he had been asking GNU to remove GNOME from their list of packages since 2019. In 2021, GNOME was removed from the list. GNOME proceeded to remove mentions of any link to GNU from their code and documentation. The name "GNOME" was initially an acronym for GNU Network Object Model Environment, referring to the original intention of creating a distributed object framework similar to Microsoft's OLE. The acronym was eventually dropped because it no longer reflected the vision of the GNOME project.
+The California startup Eazel developed the Nautilus file manager from 1999 to 2001. De Icaza and Nat Friedman founded Helix Code (later Ximian) in 1999 in Massachusetts; this company developed GNOME's infrastructure and applications and was purchased by Novell in 2003.
+During the transition to GNOME 2 and shortly thereafter, there were brief talks about creating a GNOME Office suite. On 15 September 2003 GNOME-Office 1.0, consisting of AbiWord 2.0, GNOME-DB 1.0, and Gnumeric 1.2.0, was released. Although some release planning for GNOME Office 1.2 was happening on the gnome-office mailing list, and Gnumeric 1.4 was announced as a part of it, the 1.2 release of the suite itself never materialized. As of 4 May 2014, the GNOME wiki only mentions "GNOME/GTK applications that are useful in an office environment".
+
+
+=== GNOME 2 ===
+
+GNOME 2 was released in June 2002 and was very similar to a conventional desktop interface, featuring a simple desktop in which users could interact with virtual objects such as windows, icons, and files. GNOME 2 started out with Sawfish as its default window manager, but later switched to Metacity in GNOME 2.2. The handling of windows, applications, and files in GNOME 2 is similar to that of contemporary desktop operating systems. In the default configuration of GNOME 2, the desktop has a launcher menu for quick access to installed programs and file locations. Open windows may be accessed by a taskbar along the bottom of the screen, and the top-right corner features a notification area for programs to display notices while running in the background. However, these features can be moved to almost any position or orientation the user desires, replaced with other functions, or removed altogether.
+As of 2009, GNOME 2 was the default desktop for OpenSolaris. The MATE desktop environment is a fork of the GNOME 2 codebase.
+
+
+=== GNOME 3 ===
+
+In 2008, an increasing discontent among the community and developers about the lack of project direction and technical progress prompted the announcement of GNOME 3.0. Originally, the plan was to make only incremental changes and avoid disruption for users. This changed when efforts led to the creation of the GNOME Shell.
+GNOME 3 was released in 2011. While GNOME 1 and 2 interfaces followed the traditional desktop metaphor, the GNOME Shell adopted a more abstract metaphor with a minimalistic window management workflow, where switching between different tasks and virtual desktops occurs in a separate area called the overview. The Minimize and maximize buttons were hidden by default, leaving only the close button and application name in the window decoration.
+GNOME 3 brought many enhancements to core software. Many GNOME Core Applications also went through redesigns to provide a better user experience. Mutter replaced Metacity as the default window manager, and Adwaita replaced Clearlooks as the default theme.
+
+
+=== GNOME 40 and higher ===
+GNOME 40 was released on 24 March 2021. It immediately follows version 3, but adopts a new versioning scheme and a schedule of future major releases on a fixed six-month cycle (see Release Cycle). With this quicker release cadence, major releases became somewhat leaner, because full rewrites of major packages were not occurring as often as they were in the jumps between GNOME 1.0, 2.0, and 3.0 versions.
+GNOME 40 organizes the activities overview in a horizontal fashion, instead of using a vertical design like its predecessors. The release also brings new touchpad gestures.
+
+GNOME 41 was released on 22 September 2021 and introduced a rewritten and redesigned GNOME Software application manager, a multitasking panel and a mobile network (for WWAN) panel in settings, a new remote desktop app called Connections, updates to GNOME Music app, and improvements to the power mode settings.
+GNOME 42 was released on 23 March 2022 and introduced the option to screen record and switch light/dark themes using a new GTK API called Libadwaita. Several default apps were replaced with more modern versions such as Text Editor instead of Gedit and Console instead of Terminal.
+GNOME 43 (Guadalajara) was released on 21 September 2022 and introduced a new quick settings menu, a GNOME Files update to GTK 4, and a new 'Device Security' panel in settings, among many other changes. GNOME Web was updated, bringing in support for web apps and experimental Firefox and Chrome extension support.
+GNOME 44 (Kuala Lumpur) was released on 22 March 2023. Named after Kuala Lumpur in recognition of work done by the "GNOME.Asia" community. GNOME 44 introduced a new file chooser grid view, updated settings panels, and redesigned accessibility settings. The new quick settings menu introduced in GNOME 43 was updated, alongside the addition of several new apps and improvements to existing apps.
+GNOME 45 (Rīga) was released on 20 September 2023. It introduced redesigned app styles alongside a new activities button, which replaced both the previous "Activities" label and the app menu with a graphical workspace indicator. Other updates to the system bar included a new camera usage indicator and a keyboard shortcut to open and close the quick settings menu. GNOME 45 also introduced two new image viewer and camera apps, keyboard backlight controls, and numerous enhancements to existing apps.
+GNOME 46 (Kathmandu) was released on 20 March 2024 and featured an enhanced files app with global search, support for headless remote login via GDM, and a refreshed settings app, amongst many other app changes. Other system changes included accessibility improvements and experimental support for variable refresh rates.
+GNOME 47 (Denver) was released on 18 September 2024 and introduced support for user-selected accent colors in Libadwaita applications, allowing greater interface customization. It also brought improvements for low-resolution displays through automatic icon scaling, optimizations in screen recording with GPU hardware encoding, and various enhancements to performance, file navigation, and online accounts.
+GNOME 48 (Bengaluru) was released on 19 March 2025 and is included in Fedora 42 and Ubuntu 25.04. This version introduced notification grouping by application (notification stacking), performance improvements such as dynamic triple buffering, and optimizations in CPU and memory usage across key system components. It also included improvements in file indexing and graphical stability on systems with dedicated GPUs.
+GNOME 49 (Brescia) was released in September 2025 and is included in Fedora 43 and Ubuntu 25.10. It deprecated X11 support, disabling it by default. It also replaced the video player Totem and the document viewer Evince with Showtime and Papers, respectively, and introduced shutting down and restarting the computer when logged out.
+GNOME 50 (Tokyo) was released on 18 March 2026. GNOME 50 removed X11 support from the source code. It introduced new parental control features, accessibility improvements such as global options and reduced animations, and optimizations in core applications such as Files (Nautilus) and Calendar. It also added improvements to remote desktop with hardware acceleration, expanded graphics support (including enhancements for NVIDIA and variable refresh rates), and new options in system settings.
+
+
+=== GNOME Panel ===
+
+GNOME Panel was a configurable taskbar for GNOME. It formed a core part of the desktop in GNOME 1 and GNOME 2. It was replaced in GNOME 3 by default with GNOME Shell, which only works with the Mutter compositor. GNOME Panel served as Fallback Mode until GNOME 3.8 when Mutter could not be executed. It was replaced with a suite of officially supported GNOME Shell extensions named GNOME Classic. Now it is part of GNOME Flashback, an official session for GNOME 3, which provides a user experience similar to GNOME 2. In GNOME 3, customizing GNOME Panel is done by pressing the Alt key while right-clicking on the panel.
+By default, GNOME Flashback contains two panels (one on the top, and one to its opposite on the bottom) spanning the width of the screen. The top panel usually contains navigation menus labeled "Applications" and "Places" in that order, as the "System" menu from GNOME 2.x has been replaced by a control panel in GNOME 3.x. These menus hold links to common applications and areas of the filesystem, respectively. A user menu placed on the opposite side of the screen, which has been available since GNOME 2.14 but has become more prominent in GNOME 3.x, holds access to account and system settings as well as options to log out, switch user, and shut down the computer. The top panel usually contains a clock/calendar and a notification area, which can double as a sort of dock, as well. The bottom panel is commonly empty by default (other than a set of buttons to navigate between desktops) due to its use in the navigation between windows (windows minimize to the bottom panel by default).
+
+Users can populate these panels with other menus and buttons, such as search boxes and icons, with the icons in particular (called launchers) performing functions similar to the quick-launch feature found in the Microsoft Windows 98–Vista taskbar. Other applications can also be attached to the panels. Anything on these panels can be moved, removed, or configured in other ways. For example, a migrating Windows user may move the application menu and notification area positioned in the top panel into a 'start' menu and notification tray on the bottom panel, then remove the top panel to interact with GNOME Panel similarly to the Windows taskbar. The version of GNOME Panel available in the repository for Ubuntu 12.04 offers a modified version of Fallback Mode with the addition of a custom theme and ports of Ubuntu's own Indicators from their old GNOME 2.x desktop. Trisquel uses Fallback Mode (Flashback) for its main desktop, because GNOME Shell requires 3D acceleration as it relies on graphics composition, while some free software drivers do not support 3D acceleration, among other reasons like usability and stability.
+
+
+== Releases ==
+
+
+=== Release cycle ===
+
+Each of the component software products in the GNOME project has its own version number and release schedule. However, individual module maintainers coordinate their efforts to create a full GNOME stable release on an approximately six-month schedule, alongside its underlying libraries such as GTK and GLib. Some experimental projects are excluded from these releases.
+Before GNOME 40, GNOME version numbers followed the scheme v.xx.yy. Here, v is a major version, which can include large changes such as ABI breakage; these have no regular schedule and occur in response to requirements for large-scale changes. xx is a minor version, released on the above schedule of approximately every 6 months, in which the 1- or 2-digit number's parity indicates the type of release: if xx is even (e.g. 3.20) the release is considered stable, whereas if xx is odd, it represents a current development snapshot (e.g. 3.21) that will eventually evolve into the next stable release. yy indicates a point release, e.g. 3.20.6; these are made on a frequency of weeks in order to fix issues, add non-breaking enhancements, etc.
+GNOME 40 started a new versioning scheme in which a single number is incremented with each semi-annual release. The number is followed by a dot and then "alpha", "beta", or "rc" for a development release, or a decimal for a minor stable release (much like the yy mentioned previously).
+GNOME releases are made to the main FTP server in the form of source code with configure scripts, which are compiled by operating system vendors and integrated with the rest of their systems before distribution. Most vendors only use stable and tested versions of GNOME and provide it in the form of easily installed, pre-compiled packages. The source code of every stable and development version of GNOME is stored in the GNOME git source code repository.
+A number of build scripts (such as JHBuild or formerly GARNOME) are available to help automate the process of compiling the source code.
+
+
+=== Release history ===
+
+
+== Development ==
+GNOME is developed by GNOME Project. GNOME development is loosely managed. Since the introduction of Discourse forum in 2019, the discussion moved from mailing lists and in October 2022, the project announced the plan to close all its public mailing lists.
+GNOME developers and users gather at an annual GUADEC meeting to discuss the current state and the future direction of GNOME. GNOME incorporates standards and programs from freedesktop.org to better support interoperability with other desktops.
+GNOME is mainly written in C, XML, C++, C#, HTML, Vala, Python, JavaScript, CSS, and more. A number of language bindings are available for various languages.
+
+
+=== Development platform ===
+The GLib data structures and utilities library, GObject object and type system and GTK widget toolkit along with the Adwaita design language implemented by Libadwaita, comprise the core of the GNOME development platform. This foundation is further extended with the D-Bus framework, Cairo 2D vector-based drawing library, Cogl accelerated graphics library, Pango international text rendering library, PulseAudio and PipeWire low-level audio APIs, GStreamer multimedia framework, and several specialized libraries including NetworkManager, PackageKit, Telepathy (instant messaging), and WebKit.
+
+GNOME Display Manager (GDM), which manages Wayland and X11 user sessions.
+Tracker automatically searches directories for files and keeps an index of them to provide fast search; heavily integrated into GNOME Shell's search functionality and GNOME Files.
+GVfs, an abstraction layer framework for file systems augmenting GIO; integrated into core components like GNOME Files and GNOME Disks.
+dconf a backend for GSettings.
+Mutter, the Wayland compositor.
+Linux color management, udev, etc.
+Evolution Data Server, responsible for managing mail, calendar, address book, tasks and memo information.
+Meson as build automation tool of choice
+BuildStream, a distribution agnostic build and integration tool
+
+
+=== Dependencies ===
+The GNOME desktop environment does not consist solely of the graphical control element library GTK and the core applications that make use of it. There are quite a few additional software packages that make up the GNOME desktop environment, such as the above.
+
+
+==== Windowing system ====
+
+GNOME runs on Wayland. Wayland support was introduced in GNOME 3.10 and deemed "for the majority of users […] a usable day to day experience" by 3.20, at which point Wayland became the default user session. With GNOME 3.24, Wayland compatibility was extended to Nvidia drivers. In GNOME 3.30 or later, it was possible to run GNOME without X11 running at startup, using only Wayland. In GNOME 50, using the X11 session in Mutter is no longer possible, and GNOME became one of the first desktop environments to only support Wayland. X11 applications can still be run though XWayland.
+
+
+==== systemd ====
+
+In May 2011 Lennart Poettering proposed systemd as a GNOME dependency. 
+As systemd is available only on Linux, the proposal led to a discussion of possibly dropping support for other platforms in future GNOME releases. Since GNOME 3.2, multiseat support has only been available on systems using systemd. 
+In November 2012 the GNOME release team concluded there will be no compile time dependency on systemd for basic functionality, like session tracking. For nontrivial functionality, like power management, compile time dependency is possible. For example, there is no concept of systemd inhibitors in alternatives like consolekit. A package manager may want to ensure that the system is not turned off while the upgrade is taking place.
+Since GNOME 49 systemd became a stronger dependency. Adrian Vovk had announced two major changes: GDM is gaining a dependency on systemd's userdb infrastructure and the builtin service manager of gnome-session is being removed. Stating that:
+
+GNOME is about to gain a few strong dependencies on systemd, and this will make running GNOME harder in environments that don't have systemd available. [...] you'll need to implement replacements for more systemd components, similarly to what you have done with elogind and eudev
+
+
+== GNOME OS ==
+
+GNOME OS is an operating system designed to provide a container-centric platform that serves as both an experimental testbed and showcase of GNOME's user interface and application ecosystem.
+It is not based on any of existing Linux distributions. It is built from the ground up using tools like BuildStream, Freedesktop SDK, and GNOME Build Metadata.
+While GNOME OS shares similarities with immutable distributions like Fedora Silverblue, it remains distinct in its purpose and design, focusing solely on the GNOME ecosystem.
+
+
+=== History ===
+
+
+==== Origins and early vision (2010–2012) ====
+The concept of GNOME OS began to take shape around 2010, with discussions and planning sessions focused on creating a more unified and cohesive system for GNOME. The vision was inspired by other platforms like Android, WebOS, and MeeGo, with the goal of designing an operating system that could offer a better experience for both users and developers.
+In 2012, during the GUADEC conference held in A Coruña, a significant planning session, known as a Birds of a Feather (BoF) session, was conducted on July 30. This session brought together key members of the GNOME community to discuss and plan the future direction of GNOME OS. The discussions covered several critical areas, including application development, testing, core user experience (UX), pattern language, and support for touch and mobile devices.
+
+
+==== GNOME Continuous — formative years (2013–2019) ====
+Early OSTree-based build efforts were sometimes informally referred to as "gnome-ostree", but the continuous integration pipeline that emerged became known as GNOME Continuous, reflecting its primary role as a continuous integration and testing platform for GNOME. It was designed to provide a rolling-release environment where developers could test GNOME 3.x features and applications in isolation.
+Technologically, GNOME Continuous adopted OSTree for atomic updates, allowing the system to roll back to previous states if updates failed. This technology was later popularized by Fedora Silverblue and other immutable Linux distributions.
+Key milestones during this period include:
+
+2013: OSTree matures and GNOME presents the idea publicly. OSTree development and the concept of an OSTree-based GNOME build pipeline were showcased at GUADEC 2013 and in contemporaneous OSTree releases, signaling the technical basis for a continuous build approach.
+2014: First public builds of GNOME Continuous released, enabling developers to test GNOME 3.x.
+2016: Integration with Flatpak, which introduced application sandboxing and cross-distribution compatibility, aligning with GNOME's vision for secure and portable applications.
+2018: The GNOME project formalised build metadata and adopted gnome-build-meta, moving from prototype CI to structured upstream builds.
+
+
+==== GNOME OS revival (2020–present) ====
+GNOME OS first became publicly visible as a testable reference platform around 2020, when the project published a "GNOME OS Nightly" page offering downloadable images and instructions for running the system in virtual machines or on real hardware.
+Since then the project has continued to evolve: in October 2024 Adrian Vovk published proposals to make GNOME OS more suitable for everyday use, and in mid-2025 the community launched initiatives to expand real-hardware testing and to revise update and dependency mechanisms (notably the "Summer of GNOME OS" program and discussion of stronger systemd dependencies).

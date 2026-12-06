@@ -1,0 +1,23 @@
+In computer science, a memory map is a data structure, usually residing in memory, that indicates how the computer’s memory is laid out. In the boot process of some computers, a memory map may be passed from the firmware to instruct an operating system kernel about memory layout. It contains the information regarding the size of total memory, any reserved regions and may also provide other details specific to the architecture.
+The term memory map also has different meanings in other contexts.
+
+It is the fastest and most flexible cache organization that uses an associative memory. The associative memory stores both the address and content of the memory word.
+In virtual memory implementations and memory management units, a memory map refers to page tables or hardware registers, which store the mapping between a process's virtual address space and physical memory addresses.
+In native debugger programs, a memory map refers to the mapping between loaded executable or library files and memory regions. These memory maps are used to resolve memory addresses (such as function pointers) to actual symbols.
+
+
+== PC BIOS memory map ==
+BIOS for the IBM Personal Computer and compatibles provides a set of routines that can be used by the operating system or applications to get the memory layout. Some of the available routines are:
+BIOS Function: INT 0x15, AX=0xE801:
+This BIOS interrupt call is used to get the memory size for 64MB+ configurations. It is supported by AMI BIOSes dated August 23, 1994 or later. The caller sets AX to 0xE801, then executes int 0x15. If some error has happened, the routine returns with CF (Carry Flag) set to 1. If no error, the routine returns with CF clear and the state of registers is described as follows:
+
+BIOS Function: INT 0x15, AX=0xE820 - GET SYSTEM MEMORY MAP:
+Input:
+
+SMAP buffer structure:
+
+How used: The operating system shall allocate an SMAP buffer in memory (20-byte buffer). Then set registers as specified in "Input" table. On first call, EBX should be set to 0. Next step is to call INT 0x15. If no error, the interrupt call returns with CF clear and the buffer filled with data representing first region of the memory map. EBX is updated by BIOS so that when the OS calls the routine again, the next region is returned in the buffer. BIOS sets EBX to zero if all done.
+
+
+== UEFI ==
+The UEFI provides a GetMemoryMap() boot service. A bootloader may use it to obtain the memory map.

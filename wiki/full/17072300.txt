@@ -1,0 +1,41 @@
+A NVDIMM (pronounced "en-vee-dimm") or non-volatile DIMM is a type of non-volatile memory (NVM) for computers using widely used DIMM form-factors. NVM is a memory that retains its contents even when electrical power is removed, for example from an unexpected power loss, system crash, or normal shutdown. NVDIMMs share the existing memory interconnect with ordinary DRAM DIMMs. Some of them (NVDIMM-N) act like ordinary DIMMs with added non-volatile functionality, allowing improvement of system crash recovery time. Others (NVDIMM-F) act more like a faster way to attach a solid-state drive (SSD), improving application performance. 
+NVDIMM-N products act very similarly to regular volatile memory. They use volatile memory during normal operation and dump the contents into non-volatile memory if the power fails, using an on-board backup power source. Volatile memory is faster than non-volatile; it is byte-addressable; and it can be written to arbitrarily, without concerns about wear and device lifespan. However, including a second memory to achieve non-volatility (and the on-board backup power source) increases the product cost compared to volatile memory.
+There was a lot of interest in the early 2010s for the replacement of the NAND flash technology used in SSDs, as 2D NAND scaling came to a halt. The promise of new and faster nonvolatile memory technologies, nearly as cheap as NAND flash and as fast as DRAM, lead to a goal (in 2014) to scale cost-effectively scale out so persistent memory could replace DRAM as the main system memory in enterprise systems. This did not happen: the largest of these ventures, Intel's 3D XPoint memory, was offered as a DIMM in 2019–2022, but poor market reception ultimately led to the cancellation of the department.
+Nevertheless, hope remains for new non-volatile memory technologies. Magnetoresistive RAM continues to see use. A Nano-RAM based on carbon nanotubes was announced in 2020.
+
+
+== Types ==
+There are three types of NVDIMM implementations under the JEDEC taxonomy:
+
+Some types do not exactly fit onto any of these options:
+
+As of 2024, most NVDIMMs used NAND flash as the non-volatile memory. Emerging memory technologies aim to achieve persistency without a cache or two separate memories. 
+
+Sony and Viking Technology have announced an NVDIMM-N product based on the ReRAM technology, but it never reached the market.
+Similarly, in 2015, Samsung and Netlist announced a NVDIMM-P product, possibly based on Z-NAND.
+
+
+== Backup power ==
+NVDIMMs evolved from the BBU (battery backed up) DIMM, which used a backup battery to sustain power to a volatile memory for up to 72 hours. However, batteries are disfavored in computer components because they have a limited lifespan, they may be regarded as hazardous waste, and may  contain heavy metals which violate RoHS compliance.
+When the module includes non-volatile memory, backup power is required for only a short time after the computer's main power fails, while the module copies the data from volatile to non-volatile memory. Therefore, modern NVDIMMs use on-board supercapacitors to store energy.
+
+
+== Interface ==
+A few server vendors still make products using the DDR3 interface to the computer, but standardization work in 2014 and 2015, such as at JEDEC and ACPI, was based on the DDR4 interface.
+
+
+== Support ==
+
+
+=== Hardware support ===
+Intel Xeon processors since Broadwell support NVDIMM-N.
+AMD's EPYC 7002 (Rome) and EPYC 7003 (Milan) server processors natively support NVDIMM-N.
+
+
+=== OS support ===
+Windows Server 2016 added native support for NVDIMM-N.
+Windows 10 Pro for Workstations also added native support for NVDIMM-N.
+
+
+== Uses ==
+The BBU DIMM was originally designed for use as the cache of RAID HBAs (host bus adapters) or systems, to enable data in the cache to survive a power failure. NVDIMMs have moved beyond RAID applications into fast storage appliances or in-memory processing for the data center and cloud computing.

@@ -1,0 +1,32 @@
+OrientDB is an open source NoSQL database management system written in Java. It is a multi-model database, supporting graph, document and object models, in which relationships are managed as in graph databases, with direct connections between records. It supports schema-less, schema-full and schema-mixed modes. It has a security profiling system based on users and roles and supports querying with Gremlin along with SQL extended for graph traversal. OrientDB uses several indexing mechanisms based on B-tree and extendible hashing; the latter is known as the "hash index". Each record has a surrogate key which indicates the position of the record on disk. Links between records (edges) are stored either as the record's position stored directly inside the referrer or as a B-tree of record positions (so-called record IDs or RIDs) that serves as a container of RIDs. This allows fast traversal (with O(1) complexity) of one-to-many relationships and fast addition and removal of links. As of January 2024, OrientDB was the 6th most popular graph database in the DB-Engines graph database ranking.
+The development of OrientDB relies on an open-source community. The project uses GitHub to manage the sources, contributors and versioning.
+
+
+== Engine ==
+OrientDB is built with a multi-model graph/document engine. While OrientDB includes a SQL layer, the support for edges means that these may be used to traverse relationships rather than employing a JOIN statement. OrientDB handles every record or document as an object, and the linking between objects is implemented using direct pointers to the record's positions on disk. This is reported to allow faster retrieval of related data than joins in a relational database.
+
+
+== Editions & licenses ==
+OrientDB Community Edition is free for any use under the Apache 2 license. There is no commercial version of OrientDB.
+
+
+== Applications ==
+Banking
+Big Data
+Fraud prevention
+Loan management software (Floify)
+Master data management
+Non-coding RNA human interaction database
+Recommendation engines
+Social networking
+Traffic management systems
+
+
+== History ==
+OrientDB was originally authored by Luca Garulli in 2010 as a Java rewrite of the persistent layer of the Orient ODBMS database, which he had developed in C++ in 1999. Between 2012 and 2014, the storage engine was redeveloped by Andrii Lomakin. The new engine was named "plocal", short for "paginated local", because it splits data files into pages and treats a page as a single atomic unit of change. Since 2012, the project has been sponsored by OrientDB LTD (formerly Orient Technologies LTD), a for-profit company of which Garulli is CEO and founder. In 2013, Lomakin joined the company as R&D lead engineer and co-owner.
+The word "multi-model" was first associated with databases on May 30, 2012, in Cologne, Germany, during Luca Garulli's keynote "NoSQL Adoption – What’s the Next Step?". Garulli envisioned the evolution of first- generation NoSQL products into new products with more features that could be used for multiple use cases. OrientDB was described as the first product to embrace documents, graphs, key-value, geospatial and reactive models in the same product at the core level, with the multiple models integrated into the core without using layers. For this reason, OrientDB is described as a "native" multi-model database.
+OrientDB won the 2015 InfoWorld Bossie award.
+On September 15, 2017, OrientDB LTD was acquired by CallidusCloud.
+On January 30, 2018, it was announced that SAP (company) had acquired CallidusCloud for $2.4 billion, and OrientDB was subsequently supported by SAP (company).
+On September 1, 2021, the original founder Luca Garulli left SAP (company) and created a new database project, ArcadeDB, with a similar data model, after SAP decided to stop providing commercial support for OrientDB.
+On December 30, 2024, Andrii Lomakin, author of the OrientDB storage engine, created YouTrackDB, a fork of OrientDB oriented toward graph data manipulation and support of object-oriented concepts for enterprise application developers.

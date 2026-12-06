@@ -1,0 +1,42 @@
+Travan is an 8 mm magnetic tape cartridge design developed by the 3M company, used for the storage of data in computer backups and mass storage. Over time, subsequent versions of Travan cartridges and drives have been developed that provide greater data capacity, while retaining the standard 8 mm width and 750' length. Travan is standardized under the QIC body. HP Colorado, Iomega DittoMax and AIWA Bolt are proprietary versions of the Travan format.
+The Travan format competed mainly against the DDS, AIT, and VXA formats.
+
+
+== Generations ==
+
+
+=== TR-1 ===
+Travan TR-1 cartridges offer a 400 MB native capacity with a 0.25 MB/s transfer rate using the QIC-80 media format.
+
+
+=== TR-2 ===
+TR-2 was designed by 3M, but they never marketed it.
+TR-2 cartridges were designed to have an 800 MB native capacity with a 0.25 MB/s transfer rate using the QIC-3010 media format.
+The spec called for 50 tracks across the tape, with a recording density of 22,125 flux transitions per inch (ftpi).
+
+
+=== TR-3 ===
+Travan TR-3 cartridges offer a 1.6 GB native capacity with a 0.5 MB/s transfer rate using the QIC-3020 media format.
+
+
+=== TR-4 ===
+Travan TR-4 cartridges offer a 4 GB native capacity using the QIC-3095 media format.
+Travan 8 GB cartridges offer a 4 GB native capacity with a 1.2 MB/s transfer rate.
+Travan NS8 cartridges offer a 4 GB native capacity with a 1.2 MB/s transfer rate.
+Imation HP Colorado 5 GB is a 460 ft (140 m) variation on the TR-4 standard. It offered 2.5 GB native capacity, 1 MB/s transfer rate.
+
+
+=== TR-5 ===
+
+Travan NS20 cartridges offer a 10 GB native capacity with a 2 MB/s transfer rate.
+Travan 20 GB cartridges offer a 10 GB native capacity with a 2 MB/s transfer rate.
+
+
+=== TR-7 ===
+Travan 40 GB cartridges offer a 20 GB native capacity with a 4 MB/s transfer rate.
+
+
+== Technology ==
+Travan uses a linear track technology, with data written onto individual tracks over several successive passes. Fully reading or writing a tape to full capacity may require moving the tape from reel to reel many times. The tape is not attached to the hubs, but is wrapped and held by friction. The tape is prevented from coming off at the ends using small holes punched in the tape, which are detected by optical sensors in the tape drive using a 45-degree mirror inside and a window on the side the cartridge.
+It also uses an indirect tension-band drive system, consisting of an elastic band that presses on the exterior of both reels, and also over an idler wheel on the edge of the case. A motor in the drive contacts the idler to move the tape. Because the reels wind and unwind at unequal speeds there is always some slippage occurring when the tape is in motion; frequent retensioning of the tape (achieved by winding the tape fully forwards and then backwards at high speed) is required to prevent this problem. Old tapes used many times tend to have a visibly marked stripe down the center of the tape where the band has pressed into the tape.
+Unlike some competing technologies such as Digital Linear Tape (DLT) and Linear Tape-Open (LTO), Travan technology does not automatically verify data after writing. Data verification must be done separately by the computer operator, to verify data was written successfully. If a separate verify operation is not performed after each backup, it is possible for backups to be found to be corrupt and unusable when the tapes need to be used.

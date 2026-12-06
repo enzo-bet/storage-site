@@ -1,0 +1,31 @@
+Graphics DDR SDRAM (GDDR SDRAM) is a type of synchronous dynamic random-access memory (SDRAM) specifically designed for applications requiring high bandwidth, e.g. graphics processing units (GPUs). GDDR SDRAM is distinct from the more widely known types of DDR SDRAM, such as DDR4 and DDR5, although they share some of the same features—including double data rate (DDR) data transfers. As of 2025, GDDR SDRAM has been succeeded by GDDR2, GDDR3, GDDR4, GDDR5, GDDR5X, GDDR6, GDDR6X, GDDR6W and GDDR7.
+
+
+== Generations ==
+
+
+=== DDR SGRAM ===
+GDDR was initially known as DDR SGRAM (double-data-rate synchronous graphics RAM). It was commercially introduced as a 16 Mbit memory chip by Samsung Electronics in 1998. Compared to DDR SDRAM, which is byte-accessible, GDDR SDRAM is block-accessible.
+
+
+=== GDDR2 ===
+
+
+=== GDDR3 ===
+
+
+=== GDDR4 ===
+
+
+=== GDDR5 ===
+
+
+=== GDDR6 ===
+
+
+=== GDDR7 ===
+
+
+== Table of transfer rates ==
+
+(1 lane is equivalent to 1 bit/transfer.)

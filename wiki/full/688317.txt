@@ -1,0 +1,17 @@
+WinZip is a trialware file archiver and compressor for Microsoft Windows, macOS, iOS and Android. It is developed by WinZip Computing (formerly Nico Mak Computing), which is owned by Alludo. The program can create archives in Zip file format, unpack some other archive file formats and it also has various tools for system integration.
+
+
+== History ==
+WinZip 1.0 was released in April 1991 as a graphical user interface (GUI) front-end for PKZIP. The ZIP file archive format (ZIP) was originally invented for MS-DOS in 1989 by Phil Katz.
+WinZip 5.0 implemented built-in PKZIP routines and code from Info-Zip and so no longer needed the PKZIP executable.
+
+From version 6.0 until version 9.0, registered users could download the newest versions of the software, enter their original registration information or install over the top of their existing registered version, and thereby obtain a free upgrade. This upgrade scheme was discontinued as of version 10.0.
+On May 2, 2006, WinZip Computing was acquired by Corel Corporation using the proceeds from its initial public offering.
+In 2010, WinZip went multi-platform with the release of WinZip 1.0 for Mac OS X (November 16, 2010). This initial release was compatible with Intel Macs and could be run on v10.5 'Leopard.' The iOS version of WinZip was first released on February 17, 2012, WinZip Android was first released on June 19, 2012.
+
+
+== Supported ZIP archive features ==
+128- and 256-bit key AES encryption in addition to the less secure PKZIP 2.0 encryption method used in earlier versions. The AES implementation, using Brian Gladman's code, was FIPS-197 certified, on March 27, 2003. However, Central Directory Encryption feature is not supported.
+
+
+== Release history ==
